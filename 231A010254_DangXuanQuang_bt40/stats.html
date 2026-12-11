@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Thống kê &amp; khung giờ - ClinicCare</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="top"><nav class="nav"><span class="logo">ClinicCare</span><a href="index.html" id="n1">Đặt lịch khám</a><a href="admin.html" id="n2">Quản lý lịch hẹn</a><a href="stats.html" id="n3">Thống kê &amp; khung giờ</a><a href="bt39.html">Trang chủ bt39</a></nav></header>
+<main>
+<h1>Thống kê &amp; tình trạng khung giờ</h1><p class="sub">Tổng quan lịch hẹn và xem khung giờ còn trống theo khoa, theo ngày.</p>
+<div class="stats" id="stats"></div>
+<div class="card" style="margin-bottom:18px"><h3 style="margin-top:0">Số lịch theo khoa</h3><div id="bars"></div></div>
+<div class="card"><h3 style="margin-top:0">Khung giờ còn trống</h3>
+ <div class="toolbar"><select id="d" aria-label="Khoa"></select><input type="date" id="dt" style="flex:0 1 200px" aria-label="Ngày"></div>
+ <div class="slots" id="slots"></div>
+ <p class="sub" style="margin:12px 0 0">Mỗi khung giờ nhận tối đa 3 lịch (không tính lịch đã hủy). Xanh: trống · Vàng: sắp đầy · Đỏ: đã đầy.</p></div>
+</main>
+<script src="js/common.js"></script><script src="js/stats.js"></script>
+<script>document.getElementById('n3').classList.add('active')</script>
+</body></html>

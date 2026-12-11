@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quản lý lịch hẹn - ClinicCare</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="top"><nav class="nav"><span class="logo">ClinicCare</span><a href="index.html" id="n1">Đặt lịch khám</a><a href="admin.html" id="n2">Quản lý lịch hẹn</a><a href="stats.html" id="n3">Thống kê &amp; khung giờ</a><a href="bt39.html">Trang chủ bt39</a></nav></header>
+<main>
+<h1>Tra cứu &amp; quản lý lịch hẹn</h1><p class="sub">Tìm theo số điện thoại hoặc mã lịch hẹn, đổi trạng thái và sắp xếp theo ngày khám.</p>
+<div class="toolbar">
+ <input id="q" type="search" placeholder="Nhập số điện thoại hoặc mã lịch hẹn..." aria-label="Tìm kiếm">
+ <select id="st" aria-label="Lọc trạng thái"><option value="">Mọi trạng thái</option></select>
+ <button class="btn ghost" id="sort" type="button">Ngày khám: Tăng dần ▲</button>
+</div>
+<div class="tablewrap card" style="padding:0"><table>
+<thead><tr><th>Mã lịch hẹn</th><th>Họ tên</th><th>Số điện thoại</th><th>Khoa</th><th>Ngày giờ khám</th><th>Trạng thái</th><th>Thao tác</th></tr></thead>
+<tbody id="body"></tbody></table></div>
+</main>
+<script src="js/common.js"></script><script src="js/admin.js"></script>
+<script>document.getElementById('n2').classList.add('active')</script>
+</body></html>
